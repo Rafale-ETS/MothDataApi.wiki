@@ -10,10 +10,13 @@ This documentation will present how to use and develop it.
 
 ### Usage of the API
 Quick endpoint list
+
 How to install the API on a new server
 
 ### Developpement
 Setting up a dev environment
+
 Understanding Django REST Framework
+
 Pushing fixes and new features to this repo
 
