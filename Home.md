@@ -9,7 +9,7 @@ This documentation will present how to use and develop it.
 ## Sections
 
 ### Usage of the API
-[Quick endpoint list](../Quick-endpoint-list)
+[Quick endpoint list](../Wiki/Quick-endpoint-list)
 
 How to install the API on a new server
 
